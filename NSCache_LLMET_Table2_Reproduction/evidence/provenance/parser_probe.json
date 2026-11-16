@@ -1,0 +1,1 @@
+{"all_supported_options_asserted":true,"design_target":"RAM","process_node_nm":3,"capacity_bytes":67108864,"wordwidth_bits":16384,"input_associativity_before_applyConstraint":16,"unforced_bank_rows_min_max":[1,512],"unforced_bank_columns_min_max":[1,512],"quantize":false,"NSWiring":"unsupported; no field or handler"}

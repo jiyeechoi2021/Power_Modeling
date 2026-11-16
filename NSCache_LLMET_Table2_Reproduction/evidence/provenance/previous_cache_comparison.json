@@ -1,0 +1,10 @@
+{
+  "config": "/workspace/Power_Modeling/NSCache_3nm_128MiB_Feasibility/configs/L2_3nm_128MiB_ReadLatency.cfg",
+  "stdout": "/workspace/Power_Modeling/NSCache_3nm_128MiB_Feasibility/logs/L2_3nm_128MiB_ReadLatency/20261113T061848.769717Z/stdout.log",
+  "stdout_sha256": "2390d7fef2b2afd5d9ebe510a934de56c32e75dcfc00180dca13384245029711",
+  "read_pj_per_access": "369",
+  "write_pj_per_access": "246",
+  "read_effective_pj_bit": "1.44140625",
+  "write_effective_pj_bit": "0.9609375",
+  "normalization": "historical separate read/write divided by256, not the author average rule"
+}

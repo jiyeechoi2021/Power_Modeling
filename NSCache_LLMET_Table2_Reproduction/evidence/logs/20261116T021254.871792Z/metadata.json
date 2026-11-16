@@ -1,0 +1,27 @@
+{
+  "command": [
+    "/workspace/NSCache_LLMET_Author_Reproduction_PRIVATE/build/nsc",
+    "/workspace/NSCache_LLMET_Author_Reproduction_PRIVATE/logs/20261116T021254.871792Z/executed.cfg"
+  ],
+  "cwd": "/workspace/NSCache_LLMET_Author_Reproduction_PRIVATE/runtime",
+  "started_utc": "2026-11-16T02:12:54.872572+00:00",
+  "source_commit": "2fdcbf093f806bc9a28964aca8402c42738d58e5",
+  "repository_commit": "fac8e8e5a4002e27b5675de0934ce70691402406",
+  "config_sha256": "4f59007a6e4e66bfdd0a331332451aa6656f4d13f818b6f06dcb31477015dab3",
+  "cell_sha256": "de745c1e1c9b40d2162a4fe6fdeb45f5423ce4bfd9b7034efe8a7aca90a494c3",
+  "binary_sha256": "038a0bd202c2497a735344a53a23e3c7cf1d11d665f53b25e29db11a12b0360a",
+  "environment_sha256": "e5dd4548f198d83e86c372948a2e1bec89a64bcd62ef32014b53ba6eae277657",
+  "timeout_seconds": 1800.0,
+  "status": "FINISHED",
+  "provenance": "user transcription of non-public author correspondence; original attachment/source revision unavailable",
+  "cell_path": "/workspace/NSCache_LLMET_Author_Reproduction_PRIVATE/runtime/config/New_Configs/SRAM_cell_3nm.cell",
+  "configuration": "3nm 64MiB RAM 16384bit ReadLatency; no forced bank geometry",
+  "returncode": 0,
+  "elapsed_seconds": 142.34239840100008,
+  "max_rss_kib": 12288,
+  "user_cpu_seconds": 142.064624,
+  "system_cpu_seconds": 0.013413,
+  "finished_utc": "2026-11-16T02:15:17.219813+00:00",
+  "stdout_sha256": "c6ae172c9f31eee771efd9873890166c2042f1547bf446b9d6924a473b656dec",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

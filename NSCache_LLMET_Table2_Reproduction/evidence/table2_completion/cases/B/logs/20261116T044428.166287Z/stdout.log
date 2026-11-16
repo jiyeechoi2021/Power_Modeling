@@ -1,0 +1,436 @@
+User-defined configuration file (/workspace/NSCache_LLMET_Author_Reproduction_PRIVATE/table2_completion/cases/B/logs/20261116T044428.166287Z/executed.cfg) is loaded
+
+
+====================
+DESIGN SPECIFICATION
+====================
+Design Target: Random Access Memory
+Capacity   : 512MB
+Data Width : 16384Bits (2048Bytes)
+Relax SRAM Cell: Enabled
+Bank Aspect Ratio Limit: 3.000
+Forced Data MAT Size: Disabled
+DRAM Target Residual Ratio: 0.100
+Monolithic 3D MAT: Disabled
+Monolithic MAT Tier Limit: 4
+
+Searching for the best solution that is optimized for read latency ...
+Using cell file: config/New_Configs/SRAM_cell_7nm.cell
+[WARNING] Associativity setting is ignored for non-cache designs
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+[Mat] Error: Invalid precharger voltage, capacitance, resistance, length, or column count.
+numSolutions = 491358 / numDesigns = 19448991
+Wire type: active (with repeaters)
+Repeater Size: 22.000
+Repeater Spacing: 0.063mm
+Delay: 0.362ns/mm
+Dynamic Energy: 0.000nJ/mm
+Subtheshold Leakage Power: 0.000mW/mm
+[Info] Cell exploration failures: 0 / 1
+
+=============
+   SUMMARY   
+=============
+Optimized for: Read Latency
+Memory Cell: SRAM
+Cell Area (F^2)    : 550.880 (16.000Fx34.430F)
+Cell Aspect Ratio  : 0.465
+SRAM Cell Access Transistor Width: 1.000F
+SRAM Cell NMOS Width: 1.000F
+SRAM Cell PMOS Width: 1.000F
+
+=============
+CONFIGURATION
+=============
+Bank Organization: 128 x 32
+ - Row Activation   : 32 / 128
+ - Column Activation: 4 / 32
+SubArray Organization: 2 x 2
+ - Row Activation   : 1 / 2
+ - Column Activation: 1 / 2
+ - Mat Size    : 512 Rows x 512 Columns
+Mux Level:
+ - Senseamp Mux      : 1
+ - Output Level-1 Mux: 1
+ - Output Level-2 Mux: 4
+Local Wire:
+ - Wire Type : Local Aggressive
+ - Repeater Type: Fully-Optimized Repeaters
+ - Low Swing : No
+Global Wire:
+ - Wire Type : Global Aggressive
+ - Repeater Type: Fully-Optimized Repeaters
+ - Low Swing : No
+Buffer Design Style: Latency-Optimized
+=============
+   RESULT
+=============
+CSA Model = voltage
+Area:
+ - Total Area = 15.326mm x 8.753mm = 134.139mm^2
+ |--- SubArray Area      = 118.792um x 271.754um = 32282.264um^2   (87.678%)
+ |--- Mat Area = 59.396um x 132.450um = 7867.010um^2   (89.946%)
+ - Area Efficiency = 86.429%
+Timing:
+ -  Read Latency = 12.086ns
+ |--- H-Tree Latency = 11.652ns
+ |--- SubArray Latency    = 434.368ps
+    |--- Predecoder Latency = 47.974ps
+    |--- Mat Latency   = 386.394ps
+       |--- Row Decoder Latency = 183.871ps
+       |--- Bitline Latency     = 132.276ps
+       |--- Senseamp Latency    = 1.029ps
+       |--- Precharge Latency   = 69.191ps
+       |--- Mux Latency         = 0.027ps
+ - Write Latency = 6.260ns
+ |--- H-Tree Latency = 5.826ns
+ |--- SubArray Latency    = 434.368ps
+    |--- Predecoder Latency = 47.974ps
+    |--- Mat Latency   = 386.394ps
+       |--- Row Decoder Latency = 183.871ps
+       |--- Charge Latency      = 42.251ps
+ - Read Bandwidth  = 7.537TB/s
+ - Write Bandwidth = 5.300TB/s
+Power:
+ -  Read Dynamic Energy = 45.142nJ
+ |--- H-Tree Dynamic Energy = 44.889nJ
+ |--- SubArray Dynamic Energy    = 1.978pJ per subarray
+    |--- Predecoder Dynamic Energy = 0.056pJ
+    |--- Mat Dynamic Energy   = 1.922pJ per active mat
+       |--- Row Decoder Dynamic Energy = 0.070pJ
+       |--- Mux Decoder Dynamic Energy = 0.134pJ
+       |--- Senseamp Dynamic Energy    = 0.304pJ
+       |--- Mux Dynamic Energy         = 0.000pJ
+       |--- Precharge Dynamic Energy   = 0.325pJ
+ - Write Dynamic Energy = 44.957nJ
+ |--- H-Tree Dynamic Energy = 44.889nJ
+ |--- SubArray Dynamic Energy    = 0.532pJ per subarray
+    |--- Predecoder Dynamic Energy = 0.056pJ
+    |--- Mat Dynamic Energy   = 0.476pJ per active mat
+       |--- Row Decoder Dynamic Energy = 0.070pJ
+       |--- Mux Decoder Dynamic Energy = 0.134pJ
+       |--- Mux Dynamic Energy         = 0.000pJ
+ - Leakage Power = 110.924mW
+ -- Mat Leakage Power = 6.695uW
+ |--- H-Tree Leakage Power     = 1.094mW
+ |--- SubArray Leakage Power        = 26.814uW per subarray
+
+Finished!

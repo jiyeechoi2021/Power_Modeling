@@ -1,0 +1,17 @@
+{
+  "returncode": 0,
+  "elapsed_seconds": 13.665151298999945,
+  "command": [
+    "make",
+    "-C",
+    "/workspace/Power_Modeling/NSCache_Experiment_DB/source",
+    "-j",
+    "2",
+    "target=/workspace/NSCache_LLMET_Author_Reproduction_PRIVATE/build/nsc",
+    "OUTDIR=/workspace/NSCache_LLMET_Author_Reproduction_PRIVATE/build/obj"
+  ],
+  "finished_utc": "2026-11-16T02:09:05.949852+00:00",
+  "stdout_sha256": "57cec444c2ba0604ce4bef4652c3bebdf0a0a04485ef6c0b645ec45497e52a55",
+  "stderr_sha256": "743c6d6c3e47a740c2a2387fafb0c028e546e5e2bc1560287340948578474746",
+  "binary_sha256": "038a0bd202c2497a735344a53a23e3c7cf1d11d665f53b25e29db11a12b0360a"
+}

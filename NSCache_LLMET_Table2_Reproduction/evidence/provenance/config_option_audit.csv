@@ -1,0 +1,27 @@
+option,value,recognized,parser_lines,effect
+-DesignTarget,RAM,True,259,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-CacheAccessMode,Normal,True,388,parsed; cache-specific selection is unused in RAM
+-Associativity (for cache only),16,True,348,parsed; overridden to 1 by main.cpp:728-730 for RAM
+-ProcessNode,3,True,308,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-Capacity (MB),64,True,324,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-WordWidth (bit),16384,True,330,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-DeviceRoadmap,LOP,True,360,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-LocalWireType,LocalAggressive,True,399,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-LocalWireRepeaterType,RepeatedOpt,True,425,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-LocalWireUseLowSwing,No,True,454,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-GlobalWireType,GlobalAggressive,True,466,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-GlobalWireRepeaterType,RepeatedOpt,True,492,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-GlobalWireUseLowSwing,No,True,521,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-Routing,H-tree,True,533,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-InternalSensing,true,True,542,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-MemoryCellInputFile,config/New_Configs/SRAM_cell_3nm.cell,True,561,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-Temperature (K),300,True,352,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-OptimizationTarget,ReadLatency,True,275,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-EnablePruning,Yes,True,720,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-NSWiring,true,False,,silently ignored; no parser/member/use in current source
+-BufferDesignOptimization,latency,True,729,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-StackedDieCount,1,True,845,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-PartitionGranularity,0,True,825,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-LocalTSVProjection,0,True,830,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-GlobalTSVProjection,0,True,835,parsed by unmodified InputParameter; probe assertions verify expected supported values
+-TSVRedundancy,1.0,True,840,parsed by unmodified InputParameter; probe assertions verify expected supported values

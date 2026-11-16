@@ -1,0 +1,22 @@
+{
+  "case_order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "actual_independent_runs_per_case": 2,
+  "maximum_parallel_models": 2,
+  "timeout_seconds": 1800,
+  "address_space_limit_bytes": 4294967296,
+  "changes_authorized": [
+    "ProcessNode",
+    "Capacity (MB)",
+    "MemoryCellInputFile"
+  ],
+  "normalization": "((read_nJ+write_nJ)/2)*1000/16384",
+  "capacity_mapping_unresolved": "Author16MiB for paper40MB, never20MiB",
+  "publication_forbidden": true,
+  "private_gpu_data_used": false,
+  "paper_match_criterion": "within half paper printed0.001 pJ/bit increment, no ad-hoc percent threshold",
+  "author_raw_available_new_cases": false
+}

@@ -1,0 +1,24 @@
+{
+  "classification": "PRIVATE: direct correspondence/user-transcribed author-reference reconstruction; no publication permission",
+  "original_attachment_available": false,
+  "original_attachment_hash": null,
+  "author_source_revision": null,
+  "user_confirmed_corrections": [
+    "DesignTarget: RAM",
+    "NSWiring: true",
+    "TSVRedundancy: 1.0"
+  ],
+  "inactive_options": [
+    "ForceBankA omitted because author comments it out",
+    "ViewQuantization omitted because author comments it out"
+  ],
+  "config_sha256": "4f59007a6e4e66bfdd0a331332451aa6656f4d13f818b6f06dcb31477015dab3",
+  "source_commit": "2fdcbf093f806bc9a28964aca8402c42738d58e5",
+  "repository_commit": "fac8e8e5a4002e27b5675de0934ce70691402406",
+  "source_files_verified": 54,
+  "cell_path": "/workspace/Power_Modeling/NSCache_Experiment_DB/configs/New_Configs/SRAM_cell_3nm.cell",
+  "cell_sha256": "de745c1e1c9b40d2162a4fe6fdeb45f5423ce4bfd9b7034efe8a7aca90a494c3",
+  "publications_forbidden": true,
+  "private_gpu_data_used": false,
+  "other_cases_or_sweeps_authorized": false
+}

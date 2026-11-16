@@ -1,0 +1,38 @@
+[
+  {
+    "case": "A",
+    "node_nm": 7,
+    "capacity_mib": 16,
+    "width_bits": 16384,
+    "config": "cases/A/configs/input.cfg",
+    "config_sha256": "da99d542477ac37ee6f9a631f2d50eb22b7f83881d9a421abd152774c34b540a",
+    "cell": "/workspace/Power_Modeling/NSCache_Experiment_DB/configs/New_Configs/SRAM_cell_7nm.cell",
+    "cell_sha256": "9b8dddb3472a310d162587a327ed9d930862974bb9ef4c6a398552e55f5eafff",
+    "baseline_sha256": "4f59007a6e4e66bfdd0a331332451aa6656f4d13f818b6f06dcb31477015dab3",
+    "diff": "--- verified_3nm64_RAM\n+++ A\n@@ -3,9 +3,9 @@\n -CacheAccessMode: Normal\n -Associativity (for cache only): 16\n \n--ProcessNode: 3\n+-ProcessNode: 7\n \n--Capacity (MB): 64\n+-Capacity (MB): 16\n -WordWidth (bit): 16384\n \n -DeviceRoadmap: LOP\n@@ -21,7 +21,7 @@\n -Routing: H-tree\n -InternalSensing: true\n \n--MemoryCellInputFile: config/New_Configs/SRAM_cell_3nm.cell\n+-MemoryCellInputFile: config/New_Configs/SRAM_cell_7nm.cell\n \n -Temperature (K): 300\n \n"
+  },
+  {
+    "case": "B",
+    "node_nm": 7,
+    "capacity_mib": 512,
+    "width_bits": 16384,
+    "config": "cases/B/configs/input.cfg",
+    "config_sha256": "5f96d738a72a652ec34863f53c1b6318de43dc59e25aca085e7dc3ae69704acd",
+    "cell": "/workspace/Power_Modeling/NSCache_Experiment_DB/configs/New_Configs/SRAM_cell_7nm.cell",
+    "cell_sha256": "9b8dddb3472a310d162587a327ed9d930862974bb9ef4c6a398552e55f5eafff",
+    "baseline_sha256": "4f59007a6e4e66bfdd0a331332451aa6656f4d13f818b6f06dcb31477015dab3",
+    "diff": "--- verified_3nm64_RAM\n+++ B\n@@ -3,9 +3,9 @@\n -CacheAccessMode: Normal\n -Associativity (for cache only): 16\n \n--ProcessNode: 3\n+-ProcessNode: 7\n \n--Capacity (MB): 64\n+-Capacity (MB): 512\n -WordWidth (bit): 16384\n \n -DeviceRoadmap: LOP\n@@ -21,7 +21,7 @@\n -Routing: H-tree\n -InternalSensing: true\n \n--MemoryCellInputFile: config/New_Configs/SRAM_cell_3nm.cell\n+-MemoryCellInputFile: config/New_Configs/SRAM_cell_7nm.cell\n \n -Temperature (K): 300\n \n"
+  },
+  {
+    "case": "C",
+    "node_nm": 3,
+    "capacity_mib": 512,
+    "width_bits": 16384,
+    "config": "cases/C/configs/input.cfg",
+    "config_sha256": "91435a6639a2d66eab16c2b5ab8bee44b0670b9d7bb7eab0ac3502f239794dfd",
+    "cell": "/workspace/Power_Modeling/NSCache_Experiment_DB/configs/New_Configs/SRAM_cell_3nm.cell",
+    "cell_sha256": "de745c1e1c9b40d2162a4fe6fdeb45f5423ce4bfd9b7034efe8a7aca90a494c3",
+    "baseline_sha256": "4f59007a6e4e66bfdd0a331332451aa6656f4d13f818b6f06dcb31477015dab3",
+    "diff": "--- verified_3nm64_RAM\n+++ C\n@@ -5,7 +5,7 @@\n \n -ProcessNode: 3\n \n--Capacity (MB): 64\n+-Capacity (MB): 512\n -WordWidth (bit): 16384\n \n -DeviceRoadmap: LOP\n"
+  }
+]

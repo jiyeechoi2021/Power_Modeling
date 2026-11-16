@@ -1,0 +1,116 @@
+User-defined configuration file (/workspace/NSCache_LLMET_Author_Reproduction_PRIVATE/logs/20261116T020906.009137Z/executed.cfg) is loaded
+
+
+====================
+DESIGN SPECIFICATION
+====================
+Design Target: Random Access Memory
+Capacity   : 64MB
+Data Width : 16384Bits (2048Bytes)
+Relax SRAM Cell: Enabled
+Bank Aspect Ratio Limit: 3.000
+Forced Data MAT Size: Disabled
+DRAM Target Residual Ratio: 0.100
+Monolithic 3D MAT: Disabled
+Monolithic MAT Tier Limit: 4
+
+Searching for the best solution that is optimized for read latency ...
+Using cell file: config/New_Configs/SRAM_cell_3nm.cell
+[WARNING] Associativity setting is ignored for non-cache designs
+numSolutions = 173799 / numDesigns = 19448991
+Wire type: active (with repeaters)
+Repeater Size: 12.000
+Repeater Spacing: 0.026mm
+Delay: 0.622ns/mm
+Dynamic Energy: 0.000nJ/mm
+Subtheshold Leakage Power: 0.000mW/mm
+[Info] Cell exploration failures: 0 / 1
+
+=============
+   SUMMARY   
+=============
+Optimized for: Read Latency
+Memory Cell: SRAM
+Cell Area (F^2)    : 2047.800 (30.000Fx68.260F)
+Cell Aspect Ratio  : 0.440
+SRAM Cell Access Transistor Width: 1.000F
+SRAM Cell NMOS Width: 1.000F
+SRAM Cell PMOS Width: 1.000F
+
+=============
+CONFIGURATION
+=============
+Bank Organization: 256 x 64
+ - Row Activation   : 32 / 256
+ - Column Activation: 4 / 64
+SubArray Organization: 2 x 2
+ - Row Activation   : 2 / 2
+ - Column Activation: 1 / 2
+ - Mat Size    : 128 Rows x 64 Columns
+Mux Level:
+ - Senseamp Mux      : 1
+ - Output Level-1 Mux: 1
+ - Output Level-2 Mux: 1
+Local Wire:
+ - Wire Type : Local Aggressive
+ - Repeater Type: Fully-Optimized Repeaters
+ - Low Swing : No
+Global Wire:
+ - Wire Type : Global Aggressive
+ - Repeater Type: Fully-Optimized Repeaters
+ - Low Swing : No
+Buffer Design Style: Latency-Optimized
+=============
+   RESULT
+=============
+CSA Model = voltage
+Area:
+ - Total Area = 6.622mm x 2.256mm = 14.937mm^2
+ |--- SubArray Area      = 25.399um x 34.478um = 875.714um^2   (68.963%)
+ |--- Mat Area = 12.699um x 16.384um = 208.073um^2   (72.561%)
+ - Area Efficiency = 66.241%
+Timing:
+ -  Read Latency = 7.325ns
+ |--- H-Tree Latency = 6.845ns
+ |--- SubArray Latency    = 479.461ps
+    |--- Predecoder Latency = 87.219ps
+    |--- Mat Latency   = 392.242ps
+       |--- Row Decoder Latency = 182.596ps
+       |--- Bitline Latency     = 120.330ps
+       |--- Senseamp Latency    = 14.057ps
+       |--- Precharge Latency   = 75.259ps
+       |--- Mux Latency         = 0.000ps
+ - Write Latency = 3.902ns
+ |--- H-Tree Latency = 3.423ns
+ |--- SubArray Latency    = 479.461ps
+    |--- Predecoder Latency = 87.219ps
+    |--- Mat Latency   = 392.242ps
+       |--- Row Decoder Latency = 182.596ps
+       |--- Charge Latency      = 3.091ps
+ - Read Bandwidth  = 7.188TB/s
+ - Write Bandwidth = 5.221TB/s
+Power:
+ -  Read Dynamic Energy = 14.965nJ
+ |--- H-Tree Dynamic Energy = 14.936nJ
+ |--- SubArray Dynamic Energy    = 0.226pJ per subarray
+    |--- Predecoder Dynamic Energy = 0.008pJ
+    |--- Mat Dynamic Energy   = 0.109pJ per active mat
+       |--- Row Decoder Dynamic Energy = 0.010pJ
+       |--- Mux Decoder Dynamic Energy = 0.011pJ
+       |--- Senseamp Dynamic Energy    = 0.027pJ
+       |--- Mux Dynamic Energy         = 0.000pJ
+       |--- Precharge Dynamic Energy   = 0.033pJ
+ - Write Dynamic Energy = 14.949nJ
+ |--- H-Tree Dynamic Energy = 14.936nJ
+ |--- SubArray Dynamic Energy    = 0.105pJ per subarray
+    |--- Predecoder Dynamic Energy = 0.008pJ
+    |--- Mat Dynamic Energy   = 0.049pJ per active mat
+       |--- Row Decoder Dynamic Energy = 0.010pJ
+       |--- Mux Decoder Dynamic Energy = 0.011pJ
+       |--- Mux Dynamic Energy         = 0.000pJ
+ - Leakage Power = 17.778mW
+ -- Mat Leakage Power = 261.395nW
+ |--- H-Tree Leakage Power     = 608.871uW
+ |--- SubArray Leakage Power        = 1.048uW per subarray
+
+Finished!

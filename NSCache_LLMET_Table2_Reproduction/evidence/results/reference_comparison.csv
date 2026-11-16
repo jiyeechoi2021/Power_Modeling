@@ -1,0 +1,19 @@
+attempt,reference_class,metric,reference,measured,difference,absolute_difference,relative_difference_percent,stdout
+20261116T020906.009137Z,author screenshot values transcribed in task,read_nj,14.965,14.965,0.000,0.000,0,logs/20261116T020906.009137Z/stdout.log
+20261116T020906.009137Z,author screenshot values transcribed in task,write_nj,14.949,14.949,0.000,0.000,0,logs/20261116T020906.009137Z/stdout.log
+20261116T020906.009137Z,author screenshot values transcribed in task,routing_read_nj,14.936,14.936,0.000,0.000,0,logs/20261116T020906.009137Z/stdout.log
+20261116T020906.009137Z,author screenshot values transcribed in task,routing_write_nj,14.936,14.936,0.000,0.000,0,logs/20261116T020906.009137Z/stdout.log
+20261116T020906.009137Z,author screenshot values transcribed in task,average_nj,14.957,14.957,0.000,0.000,0,logs/20261116T020906.009137Z/stdout.log
+20261116T020906.009137Z,author screenshot values transcribed in task,average_pj_bit,0.91290283203125,0.91290283203125,0E-14,0E-14,0,logs/20261116T020906.009137Z/stdout.log
+20261116T020906.009137Z,author screenshot values transcribed in task,read_pj_bit,0.91339111328125,0.91339111328125,0E-14,0E-14,0,logs/20261116T020906.009137Z/stdout.log
+20261116T020906.009137Z,author screenshot values transcribed in task,write_pj_bit,0.91241455078125,0.91241455078125,0E-14,0E-14,0,logs/20261116T020906.009137Z/stdout.log
+20261116T020906.009137Z,published LLMET Table 2; separately compared,average_pj_bit,0.917,0.91290283203125,-0.00409716796875,0.00409716796875,-0.4468013052071973827699018500,logs/20261116T020906.009137Z/stdout.log
+20261116T021254.871792Z,author screenshot values transcribed in task,read_nj,14.965,14.965,0.000,0.000,0,logs/20261116T021254.871792Z/stdout.log
+20261116T021254.871792Z,author screenshot values transcribed in task,write_nj,14.949,14.949,0.000,0.000,0,logs/20261116T021254.871792Z/stdout.log
+20261116T021254.871792Z,author screenshot values transcribed in task,routing_read_nj,14.936,14.936,0.000,0.000,0,logs/20261116T021254.871792Z/stdout.log
+20261116T021254.871792Z,author screenshot values transcribed in task,routing_write_nj,14.936,14.936,0.000,0.000,0,logs/20261116T021254.871792Z/stdout.log
+20261116T021254.871792Z,author screenshot values transcribed in task,average_nj,14.957,14.957,0.000,0.000,0,logs/20261116T021254.871792Z/stdout.log
+20261116T021254.871792Z,author screenshot values transcribed in task,average_pj_bit,0.91290283203125,0.91290283203125,0E-14,0E-14,0,logs/20261116T021254.871792Z/stdout.log
+20261116T021254.871792Z,author screenshot values transcribed in task,read_pj_bit,0.91339111328125,0.91339111328125,0E-14,0E-14,0,logs/20261116T021254.871792Z/stdout.log
+20261116T021254.871792Z,author screenshot values transcribed in task,write_pj_bit,0.91241455078125,0.91241455078125,0E-14,0E-14,0,logs/20261116T021254.871792Z/stdout.log
+20261116T021254.871792Z,published LLMET Table 2; separately compared,average_pj_bit,0.917,0.91290283203125,-0.00409716796875,0.00409716796875,-0.4468013052071973827699018500,logs/20261116T021254.871792Z/stdout.log

@@ -1,0 +1,20 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "python": "3.12.14",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "make": "GNU Make 4.4.1\nBuilt for x86_64-pc-linux-gnu\nCopyright (C) 1988-2023 Free Software Foundation, Inc.\nLicense GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.\n",
+  "build_command": [
+    "make",
+    "-C",
+    "/workspace/Power_Modeling/NSCache_Experiment_DB/source",
+    "-j",
+    "2",
+    "target=/workspace/NSCache_LLMET_Author_Reproduction_PRIVATE/build/nsc",
+    "OUTDIR=/workspace/NSCache_LLMET_Author_Reproduction_PRIVATE/build/obj"
+  ],
+  "flags": "-std=c++17 -Wall -O3 -mtune=native",
+  "source_commit": "2fdcbf093f806bc9a28964aca8402c42738d58e5",
+  "repository_commit": "fac8e8e5a4002e27b5675de0934ce70691402406",
+  "started_utc": "2026-11-16T02:08:52.284316+00:00"
+}

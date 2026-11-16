@@ -1,0 +1,14 @@
+{
+  "analysis_invocations": 2,
+  "byte_identical": true,
+  "generated_sha256": {
+    "results/all_runs.json": "a3ccbe7aabc23a4ecd2c626e35a6c2c8b30363934eb045d5cdc3c0c39be7854d",
+    "results/per_run_energy.csv": "1be60dc489b4af5d8bb3d3293f22569644c809aaca0c307fa41545e0e8a7c6e8",
+    "results/repeatability.json": "b7bd151ee9a24d3a8f6651459cf30f386e2f033e9a7641abf193e9194cd9bdcc",
+    "results/LLMET_Table2_SRAM_Comparison.csv": "7826daa5d17067935f0be001bb06e672745a63c74d78381e8d6dd5a9a5fe9c0f",
+    "results/scaling_relationships.csv": "650a2027505189c7e36938a2abc436d4f724bd2c0ca3bd201962dd234f598157",
+    "reports/LLMET_Table2_SRAM_Reproduction_Final.md": "3b584c10fcb1b8907057bba90b82f0211b0d18c5040b594aec3927b6a2eac232"
+  },
+  "publication_tests_passed": 4,
+  "new_model_executions": 0
+}

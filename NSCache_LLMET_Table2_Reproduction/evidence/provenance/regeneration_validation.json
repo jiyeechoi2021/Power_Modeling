@@ -1,0 +1,12 @@
+{
+  "analysis_runs": 2,
+  "byte_identical": true,
+  "generated_file_sha256": {
+    "results/ram_runs.json": "4ee2182497b43836fac214fc5921489d972e52c6a72aa1b30168235f03fc2c22",
+    "results/energy_and_normalization.csv": "a16c3249081f71a7ca5c4d31c3624a83a1919da3764cad05b42256af474e6e80",
+    "results/repeatability.json": "c14b9adf75d761abec8689024157f86017bb42170c30878f2928d45082d855e9",
+    "results/reference_comparison.csv": "26c036cf7cf132f2bf94af5f94f320f02a042c0b234a4b56aaa189b5d5c74040",
+    "reports/experiment_report.md": "f3694e1314134785e3a00ccde2805b08bfd25ed126c673645c2d76993aa5b8cf"
+  },
+  "actual_simulator_attempts": 2
+}

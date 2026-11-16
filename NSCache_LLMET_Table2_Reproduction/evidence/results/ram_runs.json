@@ -1,0 +1,242 @@
+[
+  {
+    "attempt": "20261116T020906.009137Z",
+    "status": "FINISHED",
+    "metadata": "logs/20261116T020906.009137Z/metadata.json",
+    "read_nj": "14.965",
+    "read_latency_ns": "7.325",
+    "write_nj": "14.949",
+    "write_latency_ns": "3.902",
+    "routing_read_nj": "14.936",
+    "routing_write_nj": "14.936",
+    "area_mm2": "14.937",
+    "leakage_mw": "17.778",
+    "feasible_solutions": "173799",
+    "explored_designs": "19448991",
+    "average_nj": "14.957",
+    "read_pj_bit": "0.91339111328125",
+    "write_pj_bit": "0.91241455078125",
+    "average_pj_bit": "0.91290283203125",
+    "routing_read_percent": "99.80621450050116939525559639",
+    "nonrouting_read_nj": "0.029",
+    "routing_write_percent": "99.91303766138203224295939528",
+    "nonrouting_write_nj": "0.013",
+    "read_active_subarray_estimate_pj": "28.928",
+    "read_bank_minus_tree_minus_active_subarray_pj": "0.072",
+    "write_active_subarray_estimate_pj": "13.440",
+    "write_bank_minus_tree_minus_active_subarray_pj": "-0.440",
+    "organization": {
+      "bank": [
+        256,
+        64
+      ],
+      "subarray": [
+        2,
+        2
+      ],
+      "mat": [
+        128,
+        64
+      ],
+      "selected_bytes": 67108864,
+      "raw_configuration": "=============\nBank Organization: 256 x 64\n - Row Activation   : 32 / 256\n - Column Activation: 4 / 64\nSubArray Organization: 2 x 2\n - Row Activation   : 2 / 2\n - Column Activation: 1 / 2\n - Mat Size    : 128 Rows x 64 Columns\nMux Level:\n - Senseamp Mux      : 1\n - Output Level-1 Mux: 1\n - Output Level-2 Mux: 1\nLocal Wire:\n - Wire Type : Local Aggressive\n - Repeater Type: Fully-Optimized Repeaters\n - Low Swing : No\nGlobal Wire:\n - Wire Type : Global Aggressive\n - Repeater Type: Fully-Optimized Repeaters\n - Low Swing : No\nBuffer Design Style: Latency-Optimized\n=============",
+      "activations": [
+        [
+          32,
+          256
+        ],
+        [
+          4,
+          64
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "active_subarrays": 128
+    },
+    "peripheral_scoped_lines": [
+      "Dynamic Energy: 0.000nJ/mm",
+      "Subtheshold Leakage Power: 0.000mW/mm",
+      "Optimized for: Read Latency",
+      "Cell Area (F^2)    : 2047.800 (30.000Fx68.260F)",
+      "Buffer Design Style: Latency-Optimized",
+      "- Total Area = 6.622mm x 2.256mm = 14.937mm^2",
+      "|--- SubArray Area      = 25.399um x 34.478um = 875.714um^2   (68.963%)",
+      "|--- Mat Area = 12.699um x 16.384um = 208.073um^2   (72.561%)",
+      "- Area Efficiency = 66.241%",
+      "-  Read Latency = 7.325ns",
+      "|--- H-Tree Latency = 6.845ns",
+      "|--- SubArray Latency    = 479.461ps",
+      "|--- Predecoder Latency = 87.219ps",
+      "|--- Mat Latency   = 392.242ps",
+      "|--- Row Decoder Latency = 182.596ps",
+      "|--- Bitline Latency     = 120.330ps",
+      "|--- Senseamp Latency    = 14.057ps",
+      "|--- Precharge Latency   = 75.259ps",
+      "|--- Mux Latency         = 0.000ps",
+      "- Write Latency = 3.902ns",
+      "|--- H-Tree Latency = 3.423ns",
+      "|--- SubArray Latency    = 479.461ps",
+      "|--- Predecoder Latency = 87.219ps",
+      "|--- Mat Latency   = 392.242ps",
+      "|--- Row Decoder Latency = 182.596ps",
+      "|--- Charge Latency      = 3.091ps",
+      "-  Read Dynamic Energy = 14.965nJ",
+      "|--- H-Tree Dynamic Energy = 14.936nJ",
+      "|--- SubArray Dynamic Energy    = 0.226pJ per subarray",
+      "|--- Predecoder Dynamic Energy = 0.008pJ",
+      "|--- Mat Dynamic Energy   = 0.109pJ per active mat",
+      "|--- Row Decoder Dynamic Energy = 0.010pJ",
+      "|--- Mux Decoder Dynamic Energy = 0.011pJ",
+      "|--- Senseamp Dynamic Energy    = 0.027pJ",
+      "|--- Mux Dynamic Energy         = 0.000pJ",
+      "|--- Precharge Dynamic Energy   = 0.033pJ",
+      "- Write Dynamic Energy = 14.949nJ",
+      "|--- H-Tree Dynamic Energy = 14.936nJ",
+      "|--- SubArray Dynamic Energy    = 0.105pJ per subarray",
+      "|--- Predecoder Dynamic Energy = 0.008pJ",
+      "|--- Mat Dynamic Energy   = 0.049pJ per active mat",
+      "|--- Row Decoder Dynamic Energy = 0.010pJ",
+      "|--- Mux Decoder Dynamic Energy = 0.011pJ",
+      "|--- Mux Dynamic Energy         = 0.000pJ",
+      "- Leakage Power = 17.778mW",
+      "-- Mat Leakage Power = 261.395nW",
+      "|--- H-Tree Leakage Power     = 608.871uW",
+      "|--- SubArray Leakage Power        = 1.048uW per subarray"
+    ],
+    "elapsed_seconds": 147.8089431850001,
+    "max_rss_kib": 12288,
+    "returncode": 0,
+    "stdout": "logs/20261116T020906.009137Z/stdout.log",
+    "stderr": "logs/20261116T020906.009137Z/stderr.log",
+    "config_sha256": "4f59007a6e4e66bfdd0a331332451aa6656f4d13f818b6f06dcb31477015dab3",
+    "cell_sha256": "de745c1e1c9b40d2162a4fe6fdeb45f5423ce4bfd9b7034efe8a7aca90a494c3",
+    "binary_sha256": "038a0bd202c2497a735344a53a23e3c7cf1d11d665f53b25e29db11a12b0360a"
+  },
+  {
+    "attempt": "20261116T021254.871792Z",
+    "status": "FINISHED",
+    "metadata": "logs/20261116T021254.871792Z/metadata.json",
+    "read_nj": "14.965",
+    "read_latency_ns": "7.325",
+    "write_nj": "14.949",
+    "write_latency_ns": "3.902",
+    "routing_read_nj": "14.936",
+    "routing_write_nj": "14.936",
+    "area_mm2": "14.937",
+    "leakage_mw": "17.778",
+    "feasible_solutions": "173799",
+    "explored_designs": "19448991",
+    "average_nj": "14.957",
+    "read_pj_bit": "0.91339111328125",
+    "write_pj_bit": "0.91241455078125",
+    "average_pj_bit": "0.91290283203125",
+    "routing_read_percent": "99.80621450050116939525559639",
+    "nonrouting_read_nj": "0.029",
+    "routing_write_percent": "99.91303766138203224295939528",
+    "nonrouting_write_nj": "0.013",
+    "read_active_subarray_estimate_pj": "28.928",
+    "read_bank_minus_tree_minus_active_subarray_pj": "0.072",
+    "write_active_subarray_estimate_pj": "13.440",
+    "write_bank_minus_tree_minus_active_subarray_pj": "-0.440",
+    "organization": {
+      "bank": [
+        256,
+        64
+      ],
+      "subarray": [
+        2,
+        2
+      ],
+      "mat": [
+        128,
+        64
+      ],
+      "selected_bytes": 67108864,
+      "raw_configuration": "=============\nBank Organization: 256 x 64\n - Row Activation   : 32 / 256\n - Column Activation: 4 / 64\nSubArray Organization: 2 x 2\n - Row Activation   : 2 / 2\n - Column Activation: 1 / 2\n - Mat Size    : 128 Rows x 64 Columns\nMux Level:\n - Senseamp Mux      : 1\n - Output Level-1 Mux: 1\n - Output Level-2 Mux: 1\nLocal Wire:\n - Wire Type : Local Aggressive\n - Repeater Type: Fully-Optimized Repeaters\n - Low Swing : No\nGlobal Wire:\n - Wire Type : Global Aggressive\n - Repeater Type: Fully-Optimized Repeaters\n - Low Swing : No\nBuffer Design Style: Latency-Optimized\n=============",
+      "activations": [
+        [
+          32,
+          256
+        ],
+        [
+          4,
+          64
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "active_subarrays": 128
+    },
+    "peripheral_scoped_lines": [
+      "Dynamic Energy: 0.000nJ/mm",
+      "Subtheshold Leakage Power: 0.000mW/mm",
+      "Optimized for: Read Latency",
+      "Cell Area (F^2)    : 2047.800 (30.000Fx68.260F)",
+      "Buffer Design Style: Latency-Optimized",
+      "- Total Area = 6.622mm x 2.256mm = 14.937mm^2",
+      "|--- SubArray Area      = 25.399um x 34.478um = 875.714um^2   (68.963%)",
+      "|--- Mat Area = 12.699um x 16.384um = 208.073um^2   (72.561%)",
+      "- Area Efficiency = 66.241%",
+      "-  Read Latency = 7.325ns",
+      "|--- H-Tree Latency = 6.845ns",
+      "|--- SubArray Latency    = 479.461ps",
+      "|--- Predecoder Latency = 87.219ps",
+      "|--- Mat Latency   = 392.242ps",
+      "|--- Row Decoder Latency = 182.596ps",
+      "|--- Bitline Latency     = 120.330ps",
+      "|--- Senseamp Latency    = 14.057ps",
+      "|--- Precharge Latency   = 75.259ps",
+      "|--- Mux Latency         = 0.000ps",
+      "- Write Latency = 3.902ns",
+      "|--- H-Tree Latency = 3.423ns",
+      "|--- SubArray Latency    = 479.461ps",
+      "|--- Predecoder Latency = 87.219ps",
+      "|--- Mat Latency   = 392.242ps",
+      "|--- Row Decoder Latency = 182.596ps",
+      "|--- Charge Latency      = 3.091ps",
+      "-  Read Dynamic Energy = 14.965nJ",
+      "|--- H-Tree Dynamic Energy = 14.936nJ",
+      "|--- SubArray Dynamic Energy    = 0.226pJ per subarray",
+      "|--- Predecoder Dynamic Energy = 0.008pJ",
+      "|--- Mat Dynamic Energy   = 0.109pJ per active mat",
+      "|--- Row Decoder Dynamic Energy = 0.010pJ",
+      "|--- Mux Decoder Dynamic Energy = 0.011pJ",
+      "|--- Senseamp Dynamic Energy    = 0.027pJ",
+      "|--- Mux Dynamic Energy         = 0.000pJ",
+      "|--- Precharge Dynamic Energy   = 0.033pJ",
+      "- Write Dynamic Energy = 14.949nJ",
+      "|--- H-Tree Dynamic Energy = 14.936nJ",
+      "|--- SubArray Dynamic Energy    = 0.105pJ per subarray",
+      "|--- Predecoder Dynamic Energy = 0.008pJ",
+      "|--- Mat Dynamic Energy   = 0.049pJ per active mat",
+      "|--- Row Decoder Dynamic Energy = 0.010pJ",
+      "|--- Mux Decoder Dynamic Energy = 0.011pJ",
+      "|--- Mux Dynamic Energy         = 0.000pJ",
+      "- Leakage Power = 17.778mW",
+      "-- Mat Leakage Power = 261.395nW",
+      "|--- H-Tree Leakage Power     = 608.871uW",
+      "|--- SubArray Leakage Power        = 1.048uW per subarray"
+    ],
+    "elapsed_seconds": 142.34239840100008,
+    "max_rss_kib": 12288,
+    "returncode": 0,
+    "stdout": "logs/20261116T021254.871792Z/stdout.log",
+    "stderr": "logs/20261116T021254.871792Z/stderr.log",
+    "config_sha256": "4f59007a6e4e66bfdd0a331332451aa6656f4d13f818b6f06dcb31477015dab3",
+    "cell_sha256": "de745c1e1c9b40d2162a4fe6fdeb45f5423ce4bfd9b7034efe8a7aca90a494c3",
+    "binary_sha256": "038a0bd202c2497a735344a53a23e3c7cf1d11d665f53b25e29db11a12b0360a"
+  }
+]

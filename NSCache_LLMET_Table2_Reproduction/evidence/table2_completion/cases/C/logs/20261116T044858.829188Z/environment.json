@@ -1,0 +1,7 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "build_environment": "/workspace/NSCache_LLMET_Author_Reproduction_PRIVATE/logs/build/environment.json",
+  "build_environment_sha256": "e5dd4548f198d83e86c372948a2e1bec89a64bcd62ef32014b53ba6eae277657",
+  "source_commit": "2fdcbf093f806bc9a28964aca8402c42738d58e5"
+}

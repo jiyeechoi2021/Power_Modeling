@@ -1,0 +1,30 @@
+[
+  {
+    "case": "A",
+    "attempts": 2,
+    "successful": 2,
+    "matching_metrics_organization": true,
+    "matching_stdout_except_path": true
+  },
+  {
+    "case": "B",
+    "attempts": 2,
+    "successful": 2,
+    "matching_metrics_organization": true,
+    "matching_stdout_except_path": true
+  },
+  {
+    "case": "D",
+    "attempts": 2,
+    "successful": 2,
+    "matching_metrics_organization": true,
+    "matching_stdout_except_path": true
+  },
+  {
+    "case": "C",
+    "attempts": 2,
+    "successful": 2,
+    "matching_metrics_organization": true,
+    "matching_stdout_except_path": true
+  }
+]

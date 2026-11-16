@@ -1,0 +1,6 @@
+{
+  "actual_attempts": 2,
+  "successful_runs": 2,
+  "identical_metrics_and_organization": true,
+  "stdout_payload_equal_except_executed_config_path": true
+}
